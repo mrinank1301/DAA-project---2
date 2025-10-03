@@ -1,0 +1,35 @@
+{
+  "small_instance": {
+    "distance_matrix": [
+      [0, 10, 15, 20],
+      [10, 0, 35, 25],
+      [15, 35, 0, 30],
+      [20, 25, 30, 0]
+    ],
+    "algorithm": "greedy",
+    "start_city": 0
+  },
+  "medium_instance": {
+    "distance_matrix": [
+      [0, 29, 20, 21, 16, 31, 100],
+      [29, 0, 15, 29, 28, 40, 72],
+      [20, 15, 0, 15, 14, 25, 81],
+      [21, 29, 15, 0, 4, 12, 92],
+      [16, 28, 14, 4, 0, 16, 94],
+      [31, 40, 25, 12, 16, 0, 90],
+      [100, 72, 81, 92, 94, 90, 0]
+    ],
+    "algorithm": "branch_bound",
+    "start_city": 0
+  },
+  "optimal_comparison": {
+    "distance_matrix": [
+      [0, 10, 15, 20],
+      [10, 0, 35, 25],
+      [15, 35, 0, 30],
+      [20, 25, 30, 0]
+    ],
+    "algorithms": ["greedy", "dynamic_programming", "backtracking", "branch_bound", "divide_conquer"]
+  }
+}
+

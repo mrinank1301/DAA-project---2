@@ -1,0 +1,45 @@
+{
+  "simple_path": {
+    "graph": [
+      [0, 1, 0, 0],
+      [1, 0, 1, 0],
+      [0, 1, 0, 1],
+      [0, 0, 1, 0]
+    ],
+    "algorithm": "greedy",
+    "description": "Simple path graph with 4 vertices"
+  },
+  "complete_graph": {
+    "graph": [
+      [0, 1, 1, 1],
+      [1, 0, 1, 1],
+      [1, 1, 0, 1],
+      [1, 1, 1, 0]
+    ],
+    "algorithm": "branch_bound",
+    "description": "Complete graph K4"
+  },
+  "petersen_subset": {
+    "graph": [
+      [0, 1, 1, 0, 0],
+      [1, 0, 1, 1, 0],
+      [1, 1, 0, 1, 1],
+      [0, 1, 1, 0, 1],
+      [0, 0, 1, 1, 0]
+    ],
+    "algorithm": "dynamic_programming",
+    "description": "5-vertex graph"
+  },
+  "comparison_instance": {
+    "graph": [
+      [0, 1, 1, 0, 0, 0],
+      [1, 0, 1, 1, 0, 0],
+      [1, 1, 0, 1, 1, 0],
+      [0, 1, 1, 0, 1, 1],
+      [0, 0, 1, 1, 0, 1],
+      [0, 0, 0, 1, 1, 0]
+    ],
+    "algorithms": ["greedy", "dynamic_programming", "branch_bound", "divide_conquer"]
+  }
+}
+
